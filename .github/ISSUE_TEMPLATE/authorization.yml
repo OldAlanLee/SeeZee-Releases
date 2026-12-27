@@ -1,0 +1,55 @@
+name: 授权意向登记 / Permission inquiry
+description: 下载无须登记。仅用于授权咨询。Permission inquiries only; no request needed to download.
+title: "[授权意向 / Permission inquiry] SeeZe 思绎 1.x"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **此表及账号名公开。请保留默认标题，不填写姓名、联系方式、单位、项目细节，不上传附件。**
+        **Public form. Keep the default title. No names, contacts, affiliations, research details or attachments.**
+        [中文政策](https://github.com/OldAlanLee/SeeZe-Releases/blob/main/RIGHTS.md) · [English](https://github.com/OldAlanLee/SeeZe-Releases/blob/main/RIGHTS.en.md)
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: 用途（可多选） / Intended uses (select all that apply)
+      multiple: true
+      options:
+        - 高校教师个人使用 / Individual use by higher-education teaching staff
+        - 教师演示或教学 / Teacher demonstration or teaching
+        - 学术机构或课题组使用 / Academic institution or research team
+        - 商业使用 / Commercial use
+        - 一般个人非商业使用咨询 / Personal non-commercial inquiry
+        - 其他授权咨询 / Other permission inquiry
+    validations:
+      required: true
+  - type: dropdown
+    id: scale
+    attributes:
+      label: 预计人数 / Estimated users
+      options:
+        - 1 人 / Individual
+        - 2–10
+        - 11–50
+        - 51–200
+        - 超过 200 / Over 200
+        - 待确定 / Undecided
+    validations:
+      required: true
+  - type: dropdown
+    id: period
+    attributes:
+      label: 预计时长 / Estimated duration
+      options:
+        - 单次 / One occasion
+        - 不超过一年 / Up to one year
+        - 超过一年 / More than one year
+        - 待确定 / Undecided
+    validations:
+      required: true
+  - type: checkboxes
+    id: notice
+    attributes:
+      label: 提交须知 / Acknowledgment
+      options:
+        - label: 我知道本次登记公开可见，且登记不等于获得书面授权。 / I understand this inquiry is public and does not grant permission.
+          required: true

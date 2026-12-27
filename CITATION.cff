@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "引用 SeeZe（思绎）时请注明软件作者李书军（OldAlanLee）与实际版本。Please cite the software author and version used."
+title: "SeeZe 思绎: Personal History Research Workbench"
+type: software
+version: "1.0.2"
+date-released: 2026-12-27
+authors:
+  - family-names: "李"
+    given-names: "书军"
+    alias: "OldAlanLee"
+url: "https://github.com/OldAlanLee/SeeZe-Releases"
+abstract: "李书军（OldAlanLee）开发的离线个人历史研究工作台。通过笔记、书稿与书目关联追溯证据，离线版按随附的专有许可提供。"
+keywords:
+  - digital humanities
+  - historical research
+  - knowledge visualization
