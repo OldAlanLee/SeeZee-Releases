@@ -6,7 +6,7 @@
 
 ## 开始前
 
-从[官方发布页](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3)的 **Assets** 下载 `SeeZee-1.0.3-Offline.zip`，解压到本机。若已解压，直接阅读随包许可，无须重复下载。符合条件的一般个人可在许可范围内免费使用。高校教师的全部使用、任何教育阶段的教师演示、学术机构或组织化使用、商业使用，均须事先取得书面授权。
+从[官方发布页](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3)的 **Assets** 下载 `SeeZee-1.0.3-Offline.zip`，解压到本机。若已解压，直接阅读随包许可，无须重复下载。符合条件的一般个人可在许可范围内免费使用。高校教师的全部使用、任何教育阶段的教师演示、学术机构或组织化使用、商业使用，均须事先取得书面授权。
 
 ## 从笔记到证据
 
@@ -20,7 +20,7 @@
 
 ## Get started
 
-Download `SeeZee-1.0.3-Offline.zip` from the [official release](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3) under **Assets**. Extract it and read [the license](RIGHTS.en.md) before use. Eligible individuals may use the program without an application. All use by higher-education teaching staff, teacher demonstrations at any level, institutional or organized use, and commercial use require prior written authorization.
+Download `SeeZee-1.0.3-Offline.zip` from the [official release](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3) under **Assets**. Extract it and read [the license](RIGHTS.en.md) before use. Eligible individuals may use the program without an application. All use by higher-education teaching staff, teacher demonstrations at any level, institutional or organized use, and commercial use require prior written authorization.
 
 1. Open `SeeZee-1.0.3.html` locally in a modern desktop browser. The interface is in Chinese. No installation, account, network connection or preloaded data is required.
 2. Choose **打开笔记库** to select a folder of UTF-8 Markdown notes. Folder selection preserves paths. Optionally use **载入书目** for a CSL JSON export from Zotero. Do not select the Zotero database.

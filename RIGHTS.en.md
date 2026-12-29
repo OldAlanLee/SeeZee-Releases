@@ -5,7 +5,7 @@ Scope: Official SeeZee 1.0.3 offline package and its public information pages ·
 
 ## 1. Public downloads and free personal-use license
 
-Anyone may read the project pages, share the [official release link](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3), and download and extract the official package to review its terms without registering. Check Section 2 before running or demonstrating the software. Nothing here restricts rights under applicable law or actions permitted by platform terms.
+Anyone may read the project pages, share the [official release link](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3), and download and extract the official package to review its terms without registering. Check Section 2 before running or demonstrating the software. Nothing here restricts rights under applicable law or actions permitted by platform terms.
 
 **Free personal-use license.** Subject to these terms, the copyright holder, 李书军 (OldAlanLee), grants individuals eligible under Section 2 a free, non-exclusive, non-transferable license to store and run the unmodified official SeeZee 1.0.3 offline edition on their own devices and keep necessary personal backups. No separate application is required. This license covers only personal learning, private reading, organization of materials and independent non-commercial research. Keep authorship, copyright and license notices intact. Share the official release link when recommending SeeZee.
 

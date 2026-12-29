@@ -4,7 +4,7 @@
 
 [首页](README.md) · [English](README.en.md) · [界面图集 / Gallery](GALLERY.md)
 
-软件版本日期与实际上传日期可能不同。请在[官方发布页](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3)的 Assets 中选择 `SeeZee-1.0.3-Offline.zip`。  
+软件版本日期与实际上传日期可能不同。请在[官方发布页](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3)的 Assets 中选择 `SeeZee-1.0.3-Offline.zip`。  
 Dates refer to software versions. Select the offline ZIP under Assets for the application.
 
 ## SeeZee 1.0.3 · 2026-12-29

@@ -14,11 +14,11 @@ If you make substantive use of SeeZee in a public work, credit the author, softw
 
 **中文**
 
-> 李书军（OldAlanLee）：《SeeZee 思绎：个人历史研究工作台》，1.0.3 版，2026 年，计算机软件。项目介绍：https://github.com/OldAlanLee/SeeZe-Releases 。
+> 李书军（OldAlanLee）：《SeeZee 思绎：个人历史研究工作台》，1.0.3 版，2026 年，计算机软件。项目介绍：https://github.com/OldAlanLee/SeeZee-Releases 。
 
 **English · Chicago-style bibliography**
 
-> Li, Shujun (OldAlanLee). *SeeZee 思绎: Personal History Research Workbench*. Version 1.0.3. Computer software, 2026. Project overview: https://github.com/OldAlanLee/SeeZe-Releases.
+> Li, Shujun (OldAlanLee). *SeeZee 思绎: Personal History Research Workbench*. Version 1.0.3. Computer software, 2026. Project overview: https://github.com/OldAlanLee/SeeZee-Releases.
 
 ## 方法或图注 · Methods or figure credit
 

@@ -9,9 +9,9 @@ Version **1.0.3** · 29 December 2026
 
 SeeZee (formerly SeeZe and Historia) is an offline research tool for historians. It connects reading notes, manuscripts and bibliographies so that a researcher can follow a line on a graph back to a passage in a note and check the basis for an interpretation.
 
-## [Download SeeZee 1.0.3 for offline use (ZIP)](https://github.com/OldAlanLee/SeeZe-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
+## [Download SeeZee 1.0.3 for offline use (ZIP)](https://github.com/OldAlanLee/SeeZee-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
 
-[Release and assets](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3) · [Quick start](START.md) · [Checksums](SHA256SUMS.txt)
+[Release and assets](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3) · [Quick start](START.md) · [Checksums](SHA256SUMS.txt)
 
 1. Download `SeeZee-1.0.3-Offline.zip` under **Assets** and extract it. GitHub’s automatic **Source code** archives and **Code → Download ZIP** contain the repository materials only.
 2. Read the [license](RIGHTS.en.md). Eligible individuals may use SeeZee free of charge without applying. **All use by higher-education teaching staff, demonstrations by teachers at any level, academic institutional or organized use and commercial use require prior written authorization.**
@@ -45,7 +45,7 @@ Version 1.0.3 processes selected files locally in the browser without an account
 The personal license covers personal learning, private reading, organization of materials and independent non-commercial research, subject to eligibility. Higher-education teaching staff need prior written authorization even for private research. SeeZee is proprietary. The offline HTML includes readable JavaScript. Please share the release link. Do not redistribute, mirror or rebrand the software without permission.
 
 - [Full policy, including authorship and academic integrity](RIGHTS.en.md)
-- [Register an inquiry in a public GitHub Issue](https://github.com/OldAlanLee/SeeZe-Releases/issues/new?template=authorization.yml) · [Privacy notice](CONTACT.md)
+- [Register an inquiry in a public GitHub Issue](https://github.com/OldAlanLee/SeeZee-Releases/issues/new?template=authorization.yml) · [Privacy notice](CONTACT.md)
 - [Citation and scholarly publication](CITATION.md)
 
 Do not post personal details, internal institutional information or research material. Downloads require no application. Filing an inquiry does not grant permission.

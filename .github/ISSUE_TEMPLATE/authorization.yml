@@ -7,7 +7,7 @@ body:
       value: |
         **此表及账号名公开。请保留默认标题，不填写姓名、联系方式、单位、项目细节，不上传附件。**
         **Public form. Keep the default title. No names, contacts, affiliations, research details or attachments.**
-        [中文政策](https://github.com/OldAlanLee/SeeZe-Releases/blob/main/RIGHTS.md) · [English](https://github.com/OldAlanLee/SeeZe-Releases/blob/main/RIGHTS.en.md)
+        [中文政策](https://github.com/OldAlanLee/SeeZee-Releases/blob/main/RIGHTS.md) · [English](https://github.com/OldAlanLee/SeeZee-Releases/blob/main/RIGHTS.en.md)
   - type: dropdown
     id: purpose
     attributes:

@@ -9,9 +9,9 @@ Personal History Research Workbench · **1.0.3** · 2026 年 12 月 29 日
 
 SeeZee（思绎，曾用名 SeeZe、Historia）帮助研究者从笔记和书目中发现值得追查的问题。它把分散在 Obsidian 笔记、书稿与 Zotero 书目中的线索放在同一张关系图中。沿着一条连线，可以回到具体段落或脚注，核对判断的依据。
 
-## [下载 SeeZee 1.0.3 离线版（ZIP）](https://github.com/OldAlanLee/SeeZe-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
+## [下载 SeeZee 1.0.3 离线版（ZIP）](https://github.com/OldAlanLee/SeeZee-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
 
-[发布页与附件](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3) · [首次使用](START.md) · [校验值](SHA256SUMS.txt)
+[发布页与附件](https://github.com/OldAlanLee/SeeZee-Releases/releases/tag/v1.0.3) · [首次使用](START.md) · [校验值](SHA256SUMS.txt)
 
 1. 下载 `SeeZee-1.0.3-Offline.zip` 并解压。GitHub 自动生成的 **Source code** 和 **Code → Download ZIP** 仅含仓库材料，程序在发布页的 **Assets** 中。
 2. 先阅读[使用许可](RIGHTS.md)。符合条件的个人可直接免费使用，无须登记。**高校教师的全部使用、任何教育阶段的教师演示、学术机构或有组织的使用及商业使用，均须事先取得书面授权。**
@@ -45,7 +45,7 @@ SeeZee（思绎，曾用名 SeeZe、Historia）帮助研究者从笔记和书目
 个人免费许可覆盖本人学习、私人阅读、资料整理与独立非商业研究，具体适用范围见许可。高校教师的私人研究也须事先取得书面授权。SeeZee 是专有软件，离线 HTML 含可查看的 JavaScript。请分享官方发布页链接；未经许可不得转载程序、制作镜像或换名发布。
 
 - [阅读完整政策：适用边界、成果归属与学术诚信](RIGHTS.md)
-- [登记授权意向（公开 GitHub Issue）](https://github.com/OldAlanLee/SeeZe-Releases/issues/new?template=authorization.yml) · [提交前须知](CONTACT.md)
+- [登记授权意向（公开 GitHub Issue）](https://github.com/OldAlanLee/SeeZee-Releases/issues/new?template=authorization.yml) · [提交前须知](CONTACT.md)
 - [软件引用格式与出版说明](CITATION.md)
 
 请勿在公开 Issue 中填写邮箱、电话、真实姓名、单位内部信息或上传研究资料。登记只用于授权咨询。下载无须登记，登记本身不构成授权。
