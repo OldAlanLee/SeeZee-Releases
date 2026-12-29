@@ -1,11 +1,19 @@
-# SeeZe 思绎｜版本记录 · Version history
+# SeeZee 思绎｜版本记录 · Version history
 
 **软件开发者及著作权人 / Developer and copyright holder：李书军（OldAlanLee）**
 
 [首页](README.md) · [English](README.en.md) · [界面图集 / Gallery](GALLERY.md)
 
-软件版本日期与实际上传日期可能不同。请在[官方发布页](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.2)的 Assets 中选择 `SeeZe-1.0.2-Offline.zip`。  
+软件版本日期与实际上传日期可能不同。请在[官方发布页](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3)的 Assets 中选择 `SeeZee-1.0.3-Offline.zip`。  
 Dates refer to software versions. Select the offline ZIP under Assets for the application.
+
+## SeeZee 1.0.3 · 2026-12-29
+
+- SeeZe 更名为 SeeZee（思绎）。
+- 「研究进度」提供「导出进度」和「导入进度」，用于保留确认与忽略记录；「成果导出」单独提供图表、数据与专题页。
+- 进度文件沿用 1.0 格式，可导入 SeeZe 和 Historia 的旧版兼容索引。先打开对应笔记库与书目，预览后再合入。
+
+SeeZe is now SeeZee. Review progress and research outputs have separate controls. Reopen the original notes and bibliography before importing a compatible index.
 
 ## SeeZe 1.0.2 · 2026-12-27
 

@@ -1,9 +1,9 @@
-# SeeZe 思绎 1.0.2｜界面图集 · Gallery
+# SeeZee 思绎 1.0.3｜界面图集 · Gallery
 
 **软件开发者 / Developer：[李书军（OldAlanLee）](https://github.com/OldAlanLee)**  
 [中文首页](README.md) · [English](README.en.md) · [授权与使用](RIGHTS.md)
 
-以下为 SeeZe 1.0.2 实际运行截图，底部附版本和署名。起始页显示首次打开时的状态，研究视图使用另外载入的 20 篇模拟笔记和 2 条示例书目。图中研究内容仅供操作说明。点击图片可查看大图。
+以下为 SeeZee 1.0.3 实际运行截图，底部附版本和署名。起始页显示首次打开时的状态，研究视图使用另外载入的 20 篇模拟笔记和 2 条示例书目。图中研究内容仅供操作说明。点击图片可查看大图。
 
 These are screenshots of the Chinese interface, captioned with the version and author. Populated views use separately loaded sample notes and bibliographic records. The examples illustrate the software and are not historical evidence.
 
@@ -11,7 +11,7 @@ These are screenshots of the Chinese interface, captioned with the version and a
 
 选择本地笔记，或先预览从 Zotero 导出的书目。 / Open local notes or preview a bibliography exported from Zotero.
 
-[![SeeZe 起始页](images/welcome.png)](images/welcome.png)
+[![SeeZee 起始页](images/welcome.png)](images/welcome.png)
 
 ## 02 · 查看关联的依据 / Inspect a connection
 
@@ -53,6 +53,18 @@ These are screenshots of the Chinese interface, captioned with the version and a
 
 查看软件内的版本、开发者和权利声明。 / The in-app author, version and copyright notice.
 
-[![SeeZe 1.0.2 软件作者李书军 OldAlanLee](images/about.png)](images/about.png)
+[![SeeZee 1.0.3 软件作者李书军 OldAlanLee](images/about.png)](images/about.png)
 
 © 2026 李书军 (OldAlanLee). All rights reserved.
+
+## 09 · 研究进度 / Review progress
+
+确认与忽略记录可保存为 JSON，下次打开原库后导入。 / Save review decisions and import them after reopening the same materials.
+
+[![研究进度](images/progress.png)](images/progress.png)
+
+## 10 · 成果导出 / Export research outputs
+
+在关系图谱下可选择当前图谱或网络分析成果。 / Export the current graph or network analysis results.
+
+[![成果导出](images/results.png)](images/results.png)

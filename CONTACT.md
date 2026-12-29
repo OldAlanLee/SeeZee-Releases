@@ -1,8 +1,8 @@
-# SeeZe 思绎｜授权意向登记 · Permission inquiries
+# SeeZee 思绎｜授权意向登记 · Permission inquiries
 
 [中文政策](RIGHTS.md) · [English policy](RIGHTS.en.md) · [首页](README.md)
 
-[下载离线包 / Download](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.2) · [使用说明 / Quick start](START.md)
+[下载离线包 / Download](https://github.com/OldAlanLee/SeeZe-Releases/releases/tag/v1.0.3) · [使用说明 / Quick start](START.md)
 
 符合一般个人非商业使用条件的用户可直接使用，下载无须提交 Issue。以下表单供须取得书面授权或需要咨询适用范围的用户使用。  
 Eligible individuals can use the software without filing an issue. Use this form for permission requests or questions about eligibility.

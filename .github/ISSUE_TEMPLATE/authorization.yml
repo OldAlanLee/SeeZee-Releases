@@ -1,6 +1,6 @@
 name: 授权意向登记 / Permission inquiry
 description: 下载无须登记。仅用于授权咨询。Permission inquiries only; no request needed to download.
-title: "[授权意向 / Permission inquiry] SeeZe 思绎 1.x"
+title: "[授权意向 / Permission inquiry] SeeZee 思绎 1.x"
 body:
   - type: markdown
     attributes:
