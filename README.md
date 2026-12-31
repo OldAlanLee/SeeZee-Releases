@@ -7,7 +7,7 @@ Personal History Research Workbench · **1.0.3** · 2026 年 12 月 29 日
 
 [English](README.en.md)　·　[界面图集](GALLERY.md)　·　[版本记录](CHANGELOG.md)　·　[使用与授权](RIGHTS.md)　·　[如何引用](CITATION.md)
 
-SeeZee（思绎，曾用名 SeeZe、Historia）帮助研究者从笔记和书目中发现值得追查的问题。它把分散在 Obsidian 笔记、书稿与 Zotero 书目中的线索放在同一张关系图中。沿着一条连线，可以回到具体段落或脚注，核对判断的依据。
+SeeZee（思绎，曾用名 SeeZe）帮助研究者从笔记和书目中发现值得追查的问题。它把分散在 Obsidian 笔记、书稿与 Zotero 书目中的线索放在同一张关系图中。沿着一条连线，可以回到具体段落或脚注，核对判断的依据。
 
 ## [下载 SeeZee 1.0.3 离线版（ZIP）](https://github.com/OldAlanLee/SeeZee-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
 
