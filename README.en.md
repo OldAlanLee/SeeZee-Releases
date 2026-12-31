@@ -7,7 +7,7 @@ Version **1.0.3** · 29 December 2026
 
 [中文](README.md) · [Gallery](GALLERY.md) · [Version history](CHANGELOG.md) · [Use and permissions](RIGHTS.en.md) · [Citation](CITATION.md)
 
-SeeZee (formerly SeeZe and Historia) is an offline research tool for historians. It connects reading notes, manuscripts and bibliographies so that a researcher can follow a line on a graph back to a passage in a note and check the basis for an interpretation.
+SeeZee (formerly SeeZe) is an offline research tool for historians. It connects reading notes, manuscripts and bibliographies so that a researcher can follow a line on a graph back to a passage in a note and check the basis for an interpretation.
 
 ## [Download SeeZee 1.0.3 for offline use (ZIP)](https://github.com/OldAlanLee/SeeZee-Releases/releases/download/v1.0.3/SeeZee-1.0.3-Offline.zip)
 
